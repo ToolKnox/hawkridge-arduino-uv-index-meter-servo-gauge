@@ -151,6 +151,8 @@ forecast if you want to get a feel for your own scale.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-arduino-uv-index-meter-servo-gauge/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=arduino-uv-index-meter-servo-gauge)
 - [Bill of Material (PDF)](docs/Arduino%20UV%20Exposure%20Meter%20with%20Servo%20Dial%20Gauge%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Arduino%20UV%20Exposure%20Meter%20with%20Servo%20Dial%20Gauge%20-%20remix%20-%20Build%20Guide.pdf)
 
