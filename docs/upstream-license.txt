@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/ by CrazyScience.
+Covers the article text, the attached files, the code shown in the article and the author photos.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt

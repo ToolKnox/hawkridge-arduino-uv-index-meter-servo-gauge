@@ -1,0 +1,715 @@
+{
+    "favorites": 93,
+    "pastContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FXN/EFGH/MKRCUBJ1/FXNEFGHMKRCUBJ1.jpg",
+        "urlString": "sensors26",
+        "bannerUrl": "https://content.instructables.com/FXN/EFGH/MKRCUBJ1/FXNEFGHMKRCUBJ1.jpg",
+        "bannerFileId": "FXNEFGHMKRCUBJ1",
+        "title": "Sensors",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 1,
+        "prizeCount": 23,
+        "bannerUrlLarge": "https://content.instructables.com/FXN/EFGH/MKRCUBJ1/FXNEFGHMKRCUBJ1.jpg",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerBody": "Contest",
+        "bannerUrlSmall": "https://content.instructables.com/FXN/EFGH/MKRCUBJ1/FXNEFGHMKRCUBJ1.jpg",
+        "hasAppleProducts": false,
+        "id": "VHHTS9WMKRCUBJG",
+        "state": "closed",
+        "deadline": "2026-03-30 23:59:00",
+        "bannerHeadline": "",
+        "startDate": "2026-02-02 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "featureFlag": true,
+    "keywords": [
+        "tinkercad",
+        "tinker3D"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "NatashaAtWork",
+    "urlString": "Build-a-Real-Time-UV-Exposure-Meter-With-Arduino",
+    "downloadUrl": "https://content.instructables.com/FFE/LRKK/MMJNP6MT/FFELRKKMMJNP6MT.jpg",
+    "publishDate": "2026-03-13 07:38:26.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/",
+    "title": "Build a Real-Time UV Exposure Meter With Arduino",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "tinkercad",
+        "Tinker3D"
+    ],
+    "supplies": "<p>These are the list of components that you should keep handy so the build process can be way quicker<\/p><p>Arduino Uno from <a href=\"https://amzn.to/3PamzEq\" rel=\"nofollow noopener noreferrer\">amazon<\/a><\/p><p><a href=\"https://amzn.to/4bsRy6g\" rel=\"nofollow noopener noreferrer\">ML8511 UV Sensor<\/a><\/p><p><a href=\"https://amzn.to/3PiwoQI\" rel=\"nofollow noopener noreferrer\">Micro Servo<\/a><\/p><p><a href=\"https://amzn.to/4rGjvO8\" rel=\"nofollow noopener noreferrer\">OLED Module 128x32<\/a><\/p><p>Jumper Cables<\/p><p>Programming Cable<\/p><p>Arduino IDE<\/p><p>Tinkercad (if you want to remix my design)<\/p><p>Ultimaker Cura (Or any other slicer)<\/p><p>PLA Filament<\/p><p>Hot Glue<\/p><p>Super Glue<\/p><p><a href=\"https://amzn.to/47uPCsC\" rel=\"nofollow noopener noreferrer\">3D Printer<\/a><\/p><p>Double Side Adhesive Tape<\/p><p>Red and Green Paint<\/p><p>Marker<\/p><p>Sunlight!<\/p><p>By buying from these links i may earn a small percent of comission at no extra cost to you<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "F0ZFZE2MMJNP6MP.jpg",
+        "modifiedDate": "2026-03-13 05:58:46.0",
+        "width": 3637,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FFE/LRKK/MMJNP6MT/FFELRKKMMJNP6MT.jpg",
+        "imageNotes": [],
+        "id": "FFELRKKMMJNP6MT",
+        "height": 3028
+    },
+    "maxStepsAllowed": 151,
+    "id": "ECX4H4PMMJNP6G7",
+    "editVersion": 1090,
+    "homePageFeaturedDate": "2026-03-13 14:16:02.0",
+    "views": 18785,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "NatashaAtWork",
+    "comments": 4,
+    "author": {
+        "downloadUrl": "https://content.instructables.com/FMZ/EBRQ/LECTZMAO/FMZEBRQLECTZMAO.jpg",
+        "about": "Just want to explore the vastness of science and make useful stuffs!!",
+        "id": "MD2DLIALECTZM5N",
+        "screenName": "CrazyScience",
+        "isAdmin": false,
+        "followersCount": 234,
+        "recent": [
+            {
+                "urlString": "Make-Sound-Visible-DIY-Chladni-Plate-With-Tunable-",
+                "downloadUrl": "https://content.instructables.com/FUO/JSBF/MWCRI1DR/FUOJSBFMWCRI1DR.jpg",
+                "title": "Make Sound Visible - DIY Chladni Plate With Tunable Frequency Control and OLED Display"
+            },
+            {
+                "urlString": "Short-Attention-Span-I-Built-a-Pocket-Reflex-Train",
+                "downloadUrl": "https://content.instructables.com/FGR/78W9/MVK58LA8/FGR78W9MVK58LA8.jpg",
+                "title": "Short Attention Span? I Built a Pocket Reflex Trainer With 3 Games to Fix It"
+            },
+            {
+                "urlString": "I-Built-a-Robot-Plant-Buddy-That-Shows-How-Thirsty",
+                "downloadUrl": "https://content.instructables.com/FHX/ZMQN/MVA0YOGS/FHXZMQNMVA0YOGS.jpg",
+                "title": "I Built a Robot Plant Buddy That Shows How Thirsty Your Plant Is With the Cutest Faces"
+            },
+            {
+                "urlString": "I-Turned-an-Old-Hard-Drive-Into-a-Smart-Weather-Cl",
+                "downloadUrl": "https://content.instructables.com/F2H/FW7Z/MUCWHH92/F2HFW7ZMUCWHH92.jpg",
+                "title": "I Turned an Old Hard Drive Into a Smart Weather Clock"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 464,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "make real time uv meter.JPG",
+                    "modifiedDate": "2026-03-13 05:58:30.0",
+                    "width": 5383,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0Z/FZE2/MMJNP6MP/F0ZFZE2MMJNP6MP.jpg",
+                    "imageNotes": [],
+                    "id": "F0ZFZE2MMJNP6MP",
+                    "height": 3028
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "make real time uv meter with arduino.gif",
+                    "modifiedDate": "2026-03-13 06:01:17.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTK/XSOB/MMJNP6NN/FTKXSOBMMJNP6NN.gif",
+                    "imageNotes": [],
+                    "id": "FTKXSOBMMJNP6NN",
+                    "height": 450
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2833.JPG",
+                    "modifiedDate": "2026-03-13 06:00:02.0",
+                    "width": 6000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZF/27EP/MMJNP6N2/FZF27EPMMJNP6N2.jpg",
+                    "imageNotes": [],
+                    "id": "FZF27EPMMJNP6N2",
+                    "height": 4000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2849.JPG",
+                    "modifiedDate": "2026-03-13 06:00:25.0",
+                    "width": 6000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FN8/IC6F/MMJNP6N8/FN8IC6FMMJNP6N8.jpg",
+                    "imageNotes": [],
+                    "id": "FN8IC6FMMJNP6N8",
+                    "height": 4000
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/",
+            "id": "S4OAUOTMMJNQFX6",
+            "title": "Build a Real-Time UV Exposure Meter With Arduino",
+            "body": "<p>Hello readers in this Instructables i will show you how to make real-time UV exposure meter with arduino.<\/p><p>Have you ever wondered what percent of UV light coming from the sun is harmful or healthy to you? The answer that almost everyone would say is a big \"NO\" and even i realized it recently.<\/p><p>Sunlight is good and it totally depends on what time of the day you go out! like for example during early hours the uv coming from the sun is in minimal quantity and its good for you.<\/p><p>The UV light peaks during the noon hours and long term exposure will damage the skin! <\/p><p>I wanted to make a device that shows the real time readings of the UV light that is coming out of the sun.<\/p><p>Note that in different parts of the earth where you live the amount of UV light coming out from the sun varies! but the light is still the same.<\/p><p>This portable UV light measuring meter is powered by USB and you can carry it anywhere since it fits in the hand.<\/p><p>It has OLED display that shows the UV light readings and parallelly there is a analog meter with a dial that shows the UV light exposure.<\/p><p>Now you may ask why use both indicators? You could have simply used any one of them.<\/p><p>This is because when you go outside due to the sunlight the OLED readings becomes barely visible, But the analog meter works best here and why settle for only one while you can have two.<\/p><p>This device is powered by Arduino uno board and the UV sensor ML8511 is used to measure the UV light.<\/p><p>Now you may ask are you sure the device shows the right readings? and how did you calibrate this device.<\/p><p>Well i calibrated the device with bare minimum indoor light that doesn't have readable UV light and to my surprise with the weather app referred from web i can see that the values almost matched in my case.<\/p><p>You can cross check from your end because the time and intensity may differ in your place compared to mine.<\/p><p>Also to double check if the device is giving right values i measured the values in the mid of the day(peak sunlight) and with the evening hours.<\/p><p>During the mid day the device showed the high UV reading whereas during the evening it was pretty much low.<\/p><p>You can consider building this project as i will be explaining the build of mine in very detailed way and the main part is you will get a chance to learn many things like the electronics, programming and the creative usage of Arduino sensor modules.<\/p><p>Like always there is a video of complete project build don't miss to check that. <\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 207,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Brave Stantia-Snaget (1).png",
+                    "modifiedDate": "2026-03-13 06:12:43.0",
+                    "width": 1004,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZR/H2VN/MMJNP7OL/FZRH2VNMMJNP7OL.png",
+                    "imageNotes": [],
+                    "id": "FZRH2VNMMJNP7OL",
+                    "height": 489
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "tinkercad design.gif",
+                    "modifiedDate": "2026-03-13 06:12:39.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVU/JTQV/MMJNP7MZ/FVUJTQVMMJNP7MZ.gif",
+                    "imageNotes": [],
+                    "id": "FVUJTQVMMJNP7MZ",
+                    "height": 450
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "basecu.jpg",
+                    "modifiedDate": "2026-03-13 06:05:44.0",
+                    "width": 1882,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRE/8QEK/MMJNP6V1/FRE8QEKMMJNP6V1.jpg",
+                    "imageNotes": [],
+                    "id": "FRE8QEKMMJNP6V1",
+                    "height": 907
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "arc.jpg",
+                    "modifiedDate": "2026-03-13 06:05:47.0",
+                    "width": 1875,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVF/PCRJ/MMJNP6VP/FVFPCRJMMJNP6VP.jpg",
+                    "imageNotes": [],
+                    "id": "FVFPCRJMMJNP6VP",
+                    "height": 864
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "toplid.jpg",
+                    "modifiedDate": "2026-03-13 06:05:52.0",
+                    "width": 1849,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FN6/1ZF9/MMJNP6WF/FN61ZF9MMJNP6WF.jpg",
+                    "imageNotes": [],
+                    "id": "FN61ZF9MMJNP6WF",
+                    "height": 862
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FZN/2WNJ/MMJNP8KF/forge-derivs/30d0a4741/base-holder.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "base-holder.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-03-13 06:16:13.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FVR/JXDP/MMJNQTZH/FVRJXDPMMJNQTZH.png",
+                        "imageNotes": [],
+                        "id": "FVRJXDPMMJNQTZH",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "base holder.stl",
+                    "modifiedDate": "2026-03-13 06:15:55.0",
+                    "downloadUrl": "https://content.instructables.com/FZN/2WNJ/MMJNP8KF/FZN2WNJMMJNP8KF.stl",
+                    "id": "FZN2WNJMMJNP8KF",
+                    "embedResourceUrl": "https://content.instructables.com/FZN/2WNJ/MMJNP8KF/FZN2WNJMMJNP8KF.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F8B/4PST/MMJNP8LE/forge-derivs/8cfc47b41/lid.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "lid.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-03-13 06:16:13.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLU/F2ST/MMJNPPTX/FLUF2STMMJNPPTX.png",
+                        "imageNotes": [],
+                        "id": "FLUF2STMMJNPPTX",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "lid.stl",
+                    "modifiedDate": "2026-03-13 06:15:56.0",
+                    "downloadUrl": "https://content.instructables.com/F8B/4PST/MMJNP8LE/F8B4PSTMMJNP8LE.stl",
+                    "id": "F8B4PSTMMJNP8LE",
+                    "embedResourceUrl": "https://content.instructables.com/F8B/4PST/MMJNP8LE/F8B4PSTMMJNP8LE.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0U/I0AH/MMJNP8ME/forge-derivs/66b03b421/dia.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "dia.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2026-03-13 06:16:24.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FC5/MIP0/MMJNRJQU/FC5MIP0MMJNRJQU.png",
+                        "imageNotes": [],
+                        "id": "FC5MIP0MMJNRJQU",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "dia.stl",
+                    "modifiedDate": "2026-03-13 06:15:57.0",
+                    "downloadUrl": "https://content.instructables.com/F0U/I0AH/MMJNP8ME/F0UI0AHMMJNP8ME.stl",
+                    "id": "F0UI0AHMMJNP8ME",
+                    "embedResourceUrl": "https://content.instructables.com/F0U/I0AH/MMJNP8ME/F0UI0AHMMJNP8ME.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step1/Tinkercad-Design-and-Slicing/",
+            "id": "SQIRCVMMMJNQFXC",
+            "title": "Tinkercad Design and Slicing",
+            "body": "<p>I designed the entire parts for this project using the <a href=\"https://www.tinkercad.com/\" rel=\"noopener noreferrer\">TinkerCad<\/a> application, its a web based application and you can use that to edit my models if you wish to.<\/p><p>The main thing here is the modules that i will be using is of standard size.<\/p><p>So you can simply use my STL files given on this step to print the parts if you don't want to further edit my design.<\/p><p>It took me quite a while to design this and i have taken care of the strength to weight ratio at the time of design, After few trials i came up with this final design.<\/p><p>You can simply use the STL file that i have given,  Export it to the slicer and follow the settings that i used.<\/p><p>I will be printing the 3 parts that i designed one after the another since i want the parts to be of different colors.<\/p><p>The 3 parts are the base, the lid and the arc(meter).<\/p><p>Base holds the electronics and hides all the wires, The arc shape is the dial and we see the analog readings from here<\/p><p>Lid holds the oled, Uv sensor and the servo and i have made enough room to fit all these components.<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step1/Tinkercad-Design-and-Slicing/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 207,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "1q.png",
+                    "modifiedDate": "2026-03-13 06:05:03.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQJ/KD9M/MMJNP6SC/FQJKD9MMMJNP6SC.png",
+                    "imageNotes": [],
+                    "id": "FQJKD9MMMJNP6SC",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "2q.png",
+                    "modifiedDate": "2026-03-13 06:04:56.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FY2/V0N0/MMJNP6RS/FY2V0N0MMJNP6RS.png",
+                    "imageNotes": [],
+                    "id": "FY2V0N0MMJNP6RS",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "3q.png",
+                    "modifiedDate": "2026-03-13 06:04:50.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZ4/AGDY/MMJNP6R9/FZ4AGDYMMJNP6R9.png",
+                    "imageNotes": [],
+                    "id": "FZ4AGDYMMJNP6R9",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "5q.png",
+                    "modifiedDate": "2026-03-13 06:04:42.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5T/MPRU/MMJNP6QA/F5TMPRUMMJNP6QA.png",
+                    "imageNotes": [],
+                    "id": "F5TMPRUMMJNP6QA",
+                    "height": 1080
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "4q.png",
+                    "modifiedDate": "2026-03-13 06:04:45.0",
+                    "width": 1920,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLT/OYXK/MMJNP6QR/FLTOYXKMMJNP6QR.png",
+                    "imageNotes": [],
+                    "id": "FLTOYXKMMJNP6QR",
+                    "height": 1080
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step2/3D-Printing/",
+            "id": "SWY6IW8MMJNQFXM",
+            "title": "3D Printing",
+            "body": "<p>After the slicing i imported the model from cura slicer to SD Card, you can use any other slicer also but i find this very user friendly with lot of slice options.<\/p><p>Now feed that gcode to 3d printer and you can see the parts getting printed, i will start with base followed by the lid and then the Arc.<\/p><p>For the pointer that sits on the servo horn i used a small piece of PLA filament,<\/p><p>Simply i glued that piece on the servo horn, This pointer can be made with 3d printing but the parts may be fragile and i didn't want that.<\/p><p>There are 3 parts in total and i printed them in different colors, Well this choice of color is based on the individual.<\/p><p>None of the parts need any rafts or supports and printing time is also very less, I used PLA filaments to print this.<\/p><p>After some time you will have the parts ready and none of them needs post processing.<\/p><p>This saves lot of time, and now we can head over to making the electronic circuit that will sit inside this 3d printed casing.<\/p><p>Well now we can build the electronics that actually is the main part of this project.<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step2/3D-Printing/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 282,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "meter sk.jpg",
+                    "modifiedDate": "2026-03-13 06:14:27.0",
+                    "width": 6104,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F93/M9Y0/MMJNP86M/F93M9Y0MMJNP86M.jpg",
+                    "imageNotes": [],
+                    "id": "F93M9Y0MMJNP86M",
+                    "height": 5348
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "uv meterorig.jpg",
+                    "modifiedDate": "2026-03-13 06:14:36.0",
+                    "width": 1704,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F24/A0N8/MMJNP88K/F24A0N8MMJNP88K.jpg",
+                    "imageNotes": [],
+                    "id": "F24A0N8MMJNP88K",
+                    "height": 829
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "uvmeter.ino",
+                    "modifiedDate": "2026-03-13 06:14:38.0",
+                    "downloadUrl": "https://content.instructables.com/FU3/4H2V/MMJNP89G/FU34H2VMMJNP89G.ino",
+                    "id": "FU34H2VMMJNP89G"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "11q.png",
+                    "modifiedDate": "2026-03-13 06:15:18.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FN6/BF8F/MMJNP8EU/FN6BF8FMMJNP8EU.png",
+                    "imageNotes": [],
+                    "id": "FN6BF8FMMJNP8EU",
+                    "height": 564
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step3/Circuit-and-Program/",
+            "id": "SNBAUD3MMJNQFXT",
+            "title": "Circuit and Program",
+            "body": "<p>The circuit is not soo complex and if you previously built some projects this circuit will be very easy to make.<\/p><p>I will break down the circuit into small steps so that it will be clear for all the readers.<\/p><p>The OLED, UV sensor and the Servo are the 3 components that we will be connecting to the uno board.<\/p><p><strong>OLED module<\/strong> comes with 4 pins<\/p><p>SCl to A5<\/p><p>SDa to A4<\/p><p>Vcc and Gnd are connected to 3.3v and the ground pin of the uno board.<\/p><p><strong>UV sensor<\/strong> comes with 3 pins(if you have 4 pins you will be using only 3 pins)<\/p><p>Vcc and Ground will be connected to 5v and the ground pin on the uno.<\/p><p>The signal output pin on the UV sensor will be connected to A0 pin.<\/p><p><strong>Micro servo<\/strong> has 3 pins<\/p><p>The signal pin is connected to D9 on the Uno.<\/p><p>Like always the vcc and ground are connected to 5v and the ground pins<\/p><p>Note: I will be powering all the components from Uno board via the USB power supply.<\/p><p>I have optimized the program for the power distribution between the components with good efficiency so that the servo jittering is eliminated.<\/p><p>After the circuit is complete simply connect the uno board to computer, Open ide and you are good to go.<\/p><p>Select the proper type of port and the board type before you click on that upload button.<\/p><p>After you have uploaded the program, You should see the message on the OLED, if you cant see anything on the OLED swap the 3v and 5v pins between the OLED and UV sensor.<\/p><p>Now you should be able to see the circuit working properly.<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step3/Circuit-and-Program/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 221,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "12q.png",
+                    "modifiedDate": "2026-03-13 06:16:40.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FS8/0WYU/MMJNP8TU/FS80WYUMMJNP8TU.png",
+                    "imageNotes": [],
+                    "id": "FS80WYUMMJNP8TU",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "13q.png",
+                    "modifiedDate": "2026-03-13 06:16:37.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDU/094S/MMJNP8SO/FDU094SMMJNP8SO.png",
+                    "imageNotes": [],
+                    "id": "FDU094SMMJNP8SO",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "16q.png",
+                    "modifiedDate": "2026-03-13 06:16:32.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F4W/NC8J/MMJNP8QF/F4WNC8JMMJNP8QF.png",
+                    "imageNotes": [],
+                    "id": "F4WNC8JMMJNP8QF",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "15q.png",
+                    "modifiedDate": "2026-03-13 06:16:35.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKT/ML32/MMJNP8RJ/FKTML32MMJNP8RJ.png",
+                    "imageNotes": [],
+                    "id": "FKTML32MMJNP8RJ",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "18q.png",
+                    "modifiedDate": "2026-03-13 06:16:42.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI0/ET2W/MMJNP8V1/FI0ET2WMMJNP8V1.png",
+                    "imageNotes": [],
+                    "id": "FI0ET2WMMJNP8V1",
+                    "height": 564
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step4/Casing-the-Electronics/",
+            "id": "S5F360TMMJNQFXZ",
+            "title": "Casing the Electronics",
+            "body": "<p>Now we will fuse the electronics and the 3d printed part, 3D printed part serve as a frame that keeps the electronics organized.<\/p><p>I will start by placing the uno board to the base of the 3d printed base, you can either use double sided adhesive tapes or hot glue.<\/p><p>If you are using hot glue make sure that the glue is not too hot which may otherwise melt the plastic of the base.<\/p><p>After the uno board is placed and the glue is dry we can head over to working with the lid part.<\/p><p>I will start by adding the UV sensor module first followed by the OLED module and lastly the micro servo.<\/p><p>Now we have the 2 halves ready and that needs to be combined into one and i will organize the extra jumpers first and then combine these two.<\/p><p>Follow the exact same placement like i did, since i have designed the base and lid and placing of components to utilize the cable space management efficiently.<\/p><p>I will use superglue at the joining part of these two parts, gently press to ensure good bonding between these.<\/p><p>Now we have the project ready and the only thing missing now is the meter which is most important and we will see how to make that in the next step.<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step4/Casing-the-Electronics/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 261,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "19q.png",
+                    "modifiedDate": "2026-03-13 06:19:48.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFS/LJDK/MMJNP9DJ/FFSLJDKMMJNP9DJ.png",
+                    "imageNotes": [],
+                    "id": "FFSLJDKMMJNP9DJ",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20q.png",
+                    "modifiedDate": "2026-03-13 06:19:46.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYA/DM21/MMJNP9C6/FYADM21MMJNP9C6.png",
+                    "imageNotes": [],
+                    "id": "FYADM21MMJNP9C6",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "21q.png",
+                    "modifiedDate": "2026-03-13 06:19:42.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FW0/UHM9/MMJNP9AU/FW0UHM9MMJNP9AU.png",
+                    "imageNotes": [],
+                    "id": "FW0UHM9MMJNP9AU",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "22q.png",
+                    "modifiedDate": "2026-03-13 06:19:39.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKR/K2KO/MMJNP99J/FKRK2KOMMJNP99J.png",
+                    "imageNotes": [],
+                    "id": "FKRK2KOMMJNP99J",
+                    "height": 564
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step5/Installing-the-Dial/",
+            "id": "SE3MP7QMMJNQFY6",
+            "title": "Installing the Dial",
+            "body": "<p>The dial was hand painted after marking the low and high levels of the UV light.<\/p><p>As you can see the white arc(meter) was divided between the low and high levels of the ultraviolet light.<\/p><p>Low levels of the UV light is indicated by the green color on the meter and it occupies almost 40% of the space on the semicircle.<\/p><p>High level of UV light is indicated by the red paint and it occupies almost 60% of the space on the half circle.<\/p><p>Here the safe level is achieved during the morning hours of sunlight and as soon as the afternoon sunlight starts the UV light reaches to high.<\/p><p>I have measured this and considering those readings i made partition on this arc, if ypu are fro different place where the sunlight intensity varies you may need to change the percentage too<\/p><p>In my case the ideal sunrise time is 6:30 am and sunset time is 6:40PM and the peak uv light was between the 11am to 2:30pm range.<\/p><p>After the paint is dry, add a tiny amount of super glue to the back of this meter and place on the frame of the servo.<\/p><p>Now for the dial i will use a small piece of pla filament, 2cm piece was used here.<\/p><p>Use small heat on the tip and gently press to form a flat surface and this will be glued to the horn of the servo.<\/p><p>This completes the build part and now lets hop in to test this project and lets see that in the next step.<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step5/Installing-the-Dial/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 286,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "23q.png",
+                    "modifiedDate": "2026-03-13 06:20:30.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAA/SC7G/MMJNP9JR/FAASC7GMMJNP9JR.png",
+                    "imageNotes": [],
+                    "id": "FAASC7GMMJNP9JR",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "make real time uv meter.gif",
+                    "modifiedDate": "2026-03-13 06:01:00.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLK/OULQ/MMJNP6NF/FLKOULQMMJNP6NF.gif",
+                    "imageNotes": [],
+                    "id": "FLKOULQMMJNP6NF",
+                    "height": 450
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "peak uv.gif",
+                    "modifiedDate": "2026-03-13 06:04:08.0",
+                    "width": 800,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYM/7QI9/MMJNP6PV/FYM7QI9MMJNP6PV.gif",
+                    "imageNotes": [],
+                    "id": "FYM7QI9MMJNP6PV",
+                    "height": 450
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "24q.png",
+                    "modifiedDate": "2026-03-13 06:20:32.0",
+                    "width": 1002,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEJ/NQF9/MMJNP9L8/FEJNQF9MMJNP9L8.png",
+                    "imageNotes": [],
+                    "id": "FEJNQF9MMJNP9L8",
+                    "height": 564
+                },
+                {
+                    "image": true,
+                    "embedHtmlCode": "<iframe allowfullscreen frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/YeuR_cGnL68?feature=oembed\" title=\"Arduino Powered UV Safety Meter with Analog Dial\" width=\"1024\" referrerpolicy=\"strict-origin-when-cross-origin\"><\/iframe>",
+                    "embedType": "VIDEO",
+                    "name": "Arduino Powered UV Safety Meter with Analog Dial",
+                    "modifiedDate": "2026-03-13 07:11:51.0",
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA4/AF93/MMJNQ0NH/FA4AF93MMJNQ0NH.jpg",
+                    "imageNotes": [],
+                    "id": "FA4AF93MMJNQ0NH",
+                    "embedResourceUrl": "https://youtu.be/YeuR_cGnL68",
+                    "embedHost": "YouTube",
+                    "embedAuthor": "CrazyScience"
+                }
+            ],
+            "showUrl": "/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step6/How-to-Use-and-a-Build-Video-Tutorial/",
+            "id": "S9BLQ97MMJNQFYC",
+            "title": "How to Use and a Build Video Tutorial",
+            "body": "<p>Well we are in the last step of this project and it is the fruit of the hard work i would say and for every builder seeing their project coming to life and put for practical application is a real bliss to see.<\/p><p>To use this project at first connect the usb cable to uno board and the other end to the power bank.<\/p><p>You will see a message on the OLED \"UV Meter ready for use\" and next the device goes for calibration and now the previous dial readings will be reset to the zero.<\/p><p>And now the device is fully ready for using, Simply expose the device to sunlight and you will see the readings on the OLED and also the Analog readings on the meter dial.<\/p><p>I have tested this device on the mid of the day(afternoon)and i saw that the meter showed max uv readings which is agreeable.<\/p><p>Then when i checked the device during evening(before sunset) the UVC levels was pretty much on the lower side.<\/p><p><strong>Well now you have a UV meter that tells you the levels of UV light and with the help of this you can decide if you want to step out of the house and pose threat to your skin or simply stay indoors<\/strong><\/p><p>This was all about making this super useful device, i have attached a complete build tutorial for this uv meter.<\/p><p>If you feel struck somewhere at the time of build you can simply leave a comment and i would be happy to answer to all your queries.<\/p><p>Thank you for your time and i wish to see many builds of yours in the i made it section, Have a great day :)<\/p>",
+            "url": "https://www.instructables.com/Build-a-Real-Time-UV-Exposure-Meter-With-Arduino/step6/How-to-Use-and-a-Build-Video-Tutorial/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "arduino",
+            "title": "Arduino",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/ECX4H4PMMJNP6G7",
+    "modifiedDate": "2026-03-25 07:45:45.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [],
+    "suppliesFiles": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "9q.png",
+            "modifiedDate": "2026-03-13 06:02:05.0",
+            "width": 1002,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FLN/DGXK/MMJNP6OI/FLNDGXKMMJNP6OI.png",
+            "imageNotes": [],
+            "id": "FLNDGXKMMJNP6OI",
+            "height": 564
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "6q.png",
+            "modifiedDate": "2026-03-13 06:01:58.0",
+            "width": 1002,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FRN/QE1U/MMJNP6NW/FRNQE1UMMJNP6NW.png",
+            "imageNotes": [],
+            "id": "FRNQE1UMMJNP6NW",
+            "height": 564
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "10q.png",
+            "modifiedDate": "2026-03-13 06:02:01.0",
+            "width": 1002,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FYL/7EDX/MMJNP6O7/FYL7EDXMMJNP6O7.png",
+            "imageNotes": [],
+            "id": "FYL7EDXMMJNP6O7",
+            "height": 564
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "8q.png",
+            "modifiedDate": "2026-03-13 06:02:08.0",
+            "width": 1002,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FU9/JQWN/MMJNP6OU/FU9JQWNMMJNP6OU.png",
+            "imageNotes": [],
+            "id": "FU9JQWNMMJNP6OU",
+            "height": 564
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "7q.png",
+            "modifiedDate": "2026-03-13 06:02:10.0",
+            "width": 1002,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F3J/MZN0/MMJNP6P7/F3JMZN0MMJNP6P7.png",
+            "imageNotes": [],
+            "id": "F3JMZN0MMJNP6P7",
+            "height": 564
+        }
+    ],
+    "status": "PUBLISHED",
+    "featuredDate": "2026-03-13 14:15:41.0"
+}
